@@ -20,6 +20,8 @@ Color code from the canon: pure Aether = cyan, corrupted = violet/crimson. Their
 | MAG_RELIC_01 | A relic glows when touched | `deep resonant bell tone, rising magical choir shimmer, powerful hum` | |
 | MAG_SEAL_CRACK_01 | Mordrak's seal cracks | `giant crystal cracking, deep magical rumble, glass splinter echo` | |
 | MAG_AWAKENING_FAIL_01 | Kael's failed Awakening | `magical swell that fizzles out, deflating whoosh, faint sparkle fading` | |
+| MAG_CRYSTAL_COLORS_01 | Aether Crystal flickers through every color (S01E01) | `magical crystal humming and rapidly shifting tones, sparkling chimes flickering up and down, building intensity` | |
+| MAG_TORCHES_OUT_01 | Every torch goes out at once (S01E01) | `many torch flames snuffed out in quick succession, sharp whooshes, then smoky hiss and silence` | |
 
 ## DRG — Dragons
 
@@ -36,6 +38,8 @@ Color code from the canon: pure Aether = cyan, corrupted = violet/crimson. Their
 | DRG_WINGS_BIG_01 | Adult dragon flight | `giant leathery wings beating slowly, strong wind gusts` | |
 | DRG_BREATH_AETHER_01 | Aether breath | `rushing stream of magical energy, crystalline roar, wind` | |
 | DRG_CRYSTAL_WAKE_01 | Dragons wake from crystal sleep | `giant crystals shattering in sequence, deep dragon breaths, rumbling cavern` | |
+| DRG_EYE_OPEN_01 | Giant dragon eye opens (S01E01) | `huge eyelid slowly opening, deep wet leathery creak, low rumble, faint crystalline ring` | |
+| DRG_DEEP_BREATH_01 | Giant dragon exhales | `enormous creature slowly exhaling, deep rumbling breath echoing in a cavern` | |
 
 ## CRT — Other creatures
 
@@ -75,6 +79,9 @@ Color code from the canon: pure Aether = cyan, corrupted = violet/crimson. Their
 | FOL_BOOK_01 | Elia's books | `old book pages flipping quickly, leather cover thump` | |
 | FOL_FORGE_FIRE_01 | Forge fire | `forge fire roaring, bellows pumping, crackling coals` | |
 | FOL_QUENCH_01 | Quenching metal | `hot metal plunged into water, loud sizzle and steam` | |
+| FOL_CROWD_MURMUR_01 | Village crowd waiting | `outdoor village crowd quietly murmuring, anticipation, evening` | |
+| FOL_CROWD_HUSH_01 | Crowd falls silent | `crowd murmur fading quickly into silence, a few shushes` | |
+| FOL_CROWD_GASP_01 | Crowd shocked | `crowd gasping in shock, then worried whispers` | |
 
 ## UI — Edit accents
 
